@@ -62,7 +62,7 @@ const About = () => {
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs font-mono">
                   <div className="flex justify-between border-b border-gruvbox-bg3/60 py-1">
                     <span className="text-gruvbox-fg">INSI</span>
-                    <span className="text-gruvbox-orange font-semibold">JR FULL-STACK (ATUAL)</span>
+                    <span className="text-gruvbox-orange font-semibold">FULL-STACK (ATUAL)</span>
                   </div>
                   <div className="flex justify-between border-b border-gruvbox-bg3/60 py-1">
                     <span className="text-gruvbox-fg">FLYRANK AI</span>
@@ -70,7 +70,7 @@ const About = () => {
                   </div>
                   <div className="flex justify-between border-b border-gruvbox-bg3/60 py-1">
                     <span className="text-gruvbox-fg">MIDAS SISTEMAS</span>
-                    <span className="text-gruvbox-yellow">JR FULL-STACK DEV</span>
+                    <span className="text-gruvbox-yellow">FULL-STACK DEV</span>
                   </div>
                   <div className="flex justify-between border-b border-gruvbox-bg3/60 py-1">
                     <span className="text-gruvbox-fg">DISTROWIKI</span>

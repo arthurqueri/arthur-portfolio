@@ -53,7 +53,7 @@ const Hero = () => {
           <span className="w-2 h-2 rounded-full bg-gruvbox-green animate-pulse" />
           <span className="text-gruvbox-green font-bold">STATUS:</span>
           <span>
-            JR FULL-STACK DEV <span className="text-[#6a1b9a] font-bold">@ INSI</span>
+            FULL-STACK DEV <span className="text-[#6a1b9a] font-bold">@ INSI</span>
           </span>
         </div>
 
