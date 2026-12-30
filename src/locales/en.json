@@ -81,9 +81,9 @@
     "p3_type": "MIDAS • In Production",
     "p3_desc": "Intelligent chatbot with LLM for natural conversations. Answers questions and automates customer service with real-time generative AI.",
     "p4_type": "Open Source",
-    "p4_desc": "Payment ledger API with append-only entries, pessimistic-lock transfers and idempotency. Java 21, Spring Boot, PostgreSQL/Flyway and 12 integration tests.",
+    "p4_desc": "Two clicks must not become two payments: append-only entries, pessimistic locking and idempotency, proven by 12 integration tests. Java 21, Spring Boot, PostgreSQL/Flyway.",
     "p5_type": "Open Source",
-    "p5_desc": "Simulated PIX checkout, full-stack: Angular + Spring Boot, BR Code/EMV payload with QR code, idempotent webhook and integration tests."
+    "p5_desc": "A repeated webhook must not confirm twice: simulated PIX checkout with BR Code/EMV payload, QR code and idempotent confirmation. Angular + Spring Boot."
   },
   "skills": {
     "subtitle": "Technologies and tools I master to create efficient solutions",

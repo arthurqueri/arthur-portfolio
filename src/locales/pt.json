@@ -81,9 +81,9 @@
     "p3_type": "MIDAS • Em Produção",
     "p3_desc": "Chatbot inteligente com LLM para conversas naturais. Responde dúvidas e automatiza atendimento com IA generativa em tempo real.",
     "p4_type": "Open Source",
-    "p4_desc": "API de ledger de pagamentos com lançamentos append-only, transferências com lock pessimista e idempotência. Java 21, Spring Boot, PostgreSQL/Flyway e 12 testes de integração.",
+    "p4_desc": "Dois cliques não podem virar dois pagamentos: lançamentos append-only, lock pessimista e idempotência, provados por 12 testes de integração. Java 21, Spring Boot, PostgreSQL/Flyway.",
     "p5_type": "Open Source",
-    "p5_desc": "Checkout PIX simulado full-stack: Angular + Spring Boot, payload BR Code/EMV com QR, webhook idempotente e testes de integração."
+    "p5_desc": "Webhook repetido não pode confirmar duas vezes: checkout PIX simulado com payload BR Code/EMV, QR e confirmação idempotente. Angular + Spring Boot."
   },
   "skills": {
     "subtitle": "Tecnologias e ferramentas que domino para criar soluções eficientes",

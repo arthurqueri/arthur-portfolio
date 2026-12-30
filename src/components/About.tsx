@@ -6,6 +6,8 @@ const About = () => {
   return (
     <section id="about" className="pt-20 pb-32 bg-gruvbox-bg1 relative overflow-hidden">
       <div className="section-ambient-glow" />
+      <div aria-hidden className="azulejo-divider" />
+      <p className="container mx-auto px-4 max-w-5xl relative z-10 font-mono text-xs text-gruvbox-fg4 mb-8">Construo sistema financeiro a partir do Maranhão, pra times em qualquer lugar. São Luís é minha base; o trabalho é remoto.</p>
       <div className="container mx-auto px-4 max-w-5xl relative z-10">
         {/* Section header in pixel font */}
         <div className="flex items-center gap-4 mb-10">

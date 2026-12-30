@@ -65,6 +65,26 @@ const Hero = () => {
           </p>
         </div>
 
+
+        {/* Lâmina ficha */}
+        <div className="w-full max-w-2xl border border-gruvbox-bg3 bg-gruvbox-bg1/70 text-left font-mono text-[11px] sm:text-xs mb-4 sm:mb-6">
+          <div className="grid sm:grid-cols-2">
+            <div className="p-3 sm:p-4 border-b sm:border-b-0 sm:border-r border-gruvbox-bg3 space-y-1.5">
+              <p className="text-gruvbox-gray uppercase tracking-wider">Ficha</p>
+              <p className="flex justify-between"><span className="text-gruvbox-fg4">Início</span><span>jun/2025</span></p>
+              <p className="flex justify-between"><span className="text-gruvbox-fg4">Atuação</span><span>Insi / Porto · investimentos</span></p>
+              <p className="flex justify-between"><span className="text-gruvbox-fg4">Base</span><span>São Luís, MA · remoto</span></p>
+              <p className="flex justify-between"><span className="text-gruvbox-fg4">Inglês</span><span>C1</span></p>
+            </div>
+            <div className="p-3 sm:p-4 space-y-1.5">
+              <p className="text-gruvbox-gray uppercase tracking-wider">Trajetória</p>
+              <p>Midas ── FlyRank ── <span className="text-gruvbox-orange">Insi</span></p>
+              <p className="text-gruvbox-gray uppercase tracking-wider pt-1">Principais posições</p>
+              <p>Payment Ledger · PIX Checkout</p>
+            </div>
+          </div>
+        </div>
+
         {/* Action Buttons */}
         <div className="flex flex-wrap items-center justify-center gap-2 sm:gap-3 mb-2 sm:mb-3 md:mb-5">
           <button

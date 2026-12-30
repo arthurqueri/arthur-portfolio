@@ -34,7 +34,7 @@ const Footer = () => {
           </span>
           <span className="text-gruvbox-bg4">│</span>
           <span className="text-[10px] text-gruvbox-fg4 font-mono">
-            portfolio.tsx
+            portfolio.tsx · Kyoka Suigetsu: desativada.
           </span>
         </div>
         <div className="flex items-center gap-3">

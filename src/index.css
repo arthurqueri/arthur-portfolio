@@ -482,3 +482,5 @@
     background: radial-gradient(ellipse 70% 45% at 50% 0%, rgba(219, 120, 88, 0.04), transparent 70%);
   }
 }
+
+.azulejo-divider{height:14px;margin-bottom:2rem;background:repeating-linear-gradient(45deg,#83a598 0 2px,transparent 2px 14px),repeating-linear-gradient(-45deg,#83a598 0 2px,transparent 2px 14px);opacity:.35}

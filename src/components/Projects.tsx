@@ -6,6 +6,7 @@ import project4 from "@/assets/project4.jpeg";
 import { useState } from "react";
 import { techIcons } from "@/lib/icons";
 import { useTranslation } from "react-i18next";
+import LedgerDemo from "./LedgerDemo";
 
 const Projects = () => {
   const { t } = useTranslation();
@@ -121,9 +122,10 @@ const Projects = () => {
                           </span>
                         </div>
 
-                        <p className="text-gruvbox-fg4 mb-3 text-xs font-mono leading-relaxed line-clamp-3">
+                        <p className="text-gruvbox-fg4 mb-3 text-xs font-mono leading-relaxed">
                           {project.description}
                         </p>
+                        {index === 0 && <LedgerDemo />}
                       </div>
 
                       <div>
