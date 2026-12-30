@@ -114,6 +114,14 @@ const Hero = () => {
             </a>
           ))}
         </div>
+
+        {/* Proof strip */}
+        <div className="mt-4 flex flex-wrap items-center justify-center gap-x-5 gap-y-1 text-[10px] sm:text-xs font-mono text-gruvbox-fg4">
+          <span><strong className="text-gruvbox-orange">Porto · investimentos</strong> {t("hero.proof1")}</span>
+          <span><strong className="text-gruvbox-orange">-30%</strong> {t("hero.proof2")}</span>
+          <span><strong className="text-gruvbox-orange">Chicago · remoto</strong> {t("hero.proof3")}</span>
+          <span><strong className="text-gruvbox-orange">C1</strong> {t("hero.proof4")}</span>
+        </div>
       </div>
 
       {/* Hero bottom slot - reserves space for ScrollRunnerBar when in Hero mode */}

@@ -1,21 +1,14 @@
 import { ExternalLink, Github } from "lucide-react";
-import { Carousel, CarouselContent, CarouselItem } from "./ui/carousel";
 import project1 from "@/assets/project1.jpg";
 import project2 from "@/assets/project2.jpeg";
 import project3 from "@/assets/project3.jpeg";
 import project4 from "@/assets/project4.jpeg";
-import { useEffect, useRef, useState } from "react";
-import Autoplay from "embla-carousel-autoplay";
-import type { EmblaCarouselType } from "embla-carousel";
+import { useState } from "react";
 import { techIcons } from "@/lib/icons";
 import { useTranslation } from "react-i18next";
 
 const Projects = () => {
   const { t } = useTranslation();
-  const plugin = useRef(Autoplay({ delay: 6000, stopOnInteraction: false }));
-  const [api, setApi] = useState<EmblaCarouselType>();
-  const [current, setCurrent] = useState(0);
-  const [count, setCount] = useState(0);
   const [expandedProjects, setExpandedProjects] = useState<Set<number>>(new Set());
 
   const projects = [
@@ -76,12 +69,6 @@ const Projects = () => {
     },
   ];
 
-  useEffect(() => {
-    if (!api) return;
-    setCount(api.scrollSnapList().length);
-    setCurrent(api.selectedScrollSnap());
-    api.on("select", () => setCurrent(api.selectedScrollSnap()));
-  }, [api]);
 
   const toggleExpand = (index: number) => {
     setExpandedProjects((prev) => {
@@ -112,21 +99,15 @@ const Projects = () => {
       </div>
 
       {/* Full-width Carousel showcase across entire viewport */}
-      <div className="w-full px-4 sm:px-6 lg:px-12 max-w-[1600px] mx-auto relative z-10">
-        <Carousel
-          setApi={setApi}
-          plugins={[plugin.current]}
-          className="w-full"
-          opts={{ align: "start", loop: true }}
-        >
-          <CarouselContent className="-ml-4">
+      <div className="container mx-auto px-4 max-w-5xl relative z-10">
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
             {projects.map((project, index) => {
               const isExpanded = expandedProjects.has(index);
               const hasMoreTags = project.tags.length > 4;
               const visibleTags = isExpanded ? project.tags : project.tags.slice(0, 4);
 
               return (
-                <CarouselItem key={index} className="pl-4 md:basis-1/2 lg:basis-1/3">
+                <div key={index}>
                   <div className="border border-gruvbox-bg3 bg-gruvbox-bg1 h-full flex flex-col group hover:border-gruvbox-orange/40 transition-all duration-300 shadow-lg">
                     {/* Title bar */}
                     <div className="tui-titlebar">
@@ -145,7 +126,7 @@ const Projects = () => {
 
                     {/* Image */}
                     <div className="relative overflow-hidden aspect-[4/3]">
-                      <img
+                      <img loading="lazy"
                         src={project.image}
                         alt={project.title}
                         className="w-full h-full object-cover grayscale-[15%] group-hover:grayscale-0 transition-all duration-500"
@@ -221,27 +202,10 @@ const Projects = () => {
                       </div>
                     </div>
                   </div>
-                </CarouselItem>
+                </div>
               );
             })}
-          </CarouselContent>
-        </Carousel>
-
-        {/* Pagination dots */}
-        <div className="flex justify-center gap-2 mt-8">
-          {Array.from({ length: count }).map((_, index) => (
-            <button
-              key={index}
-              className={`h-1.5 transition-all duration-300 cursor-pointer ${
-                index === current
-                  ? "bg-gruvbox-orange w-8"
-                  : "bg-gruvbox-bg3 w-3 hover:bg-gruvbox-bg4"
-              }`}
-              onClick={() => api?.scrollTo(index)}
-              aria-label={`${t("projects.aria_slide")} ${index + 1}`}
-            />
-          ))}
-        </div>
+          </div>
       </div>
     </section>
   );

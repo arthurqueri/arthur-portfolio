@@ -27,7 +27,7 @@ const About = () => {
                 className="w-full h-full object-cover grayscale-[15%] hover:grayscale-0 transition-all duration-300"
               />
               <span className="absolute -bottom-2.5 left-1/2 -translate-x-1/2 font-pixel text-[9px] bg-gruvbox-orange text-gruvbox-bg px-2 py-0.5 tracking-wider uppercase font-bold">
-                BUILDER
+                JAVA PLENO
               </span>
             </div>
 
@@ -36,11 +36,11 @@ const About = () => {
               {/* Header row */}
               <div className="flex items-center justify-between border-b border-gruvbox-bg3 pb-3">
                 <span className="font-pixel text-xs text-gruvbox-fg4 tracking-widest uppercase">
-                  PLAYER 1
+                  REMOTO · BRASIL
                 </span>
                 <div className="flex items-center gap-2 font-pixel text-xs text-gruvbox-fg">
                   <span>🇧🇷 🇺🇸</span>
-                  <span className="text-gruvbox-green font-bold">LVL 25</span>
+                  <span className="text-gruvbox-green font-bold">C1 EN</span>
                 </div>
               </div>
 

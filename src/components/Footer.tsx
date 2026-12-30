@@ -18,7 +18,6 @@ const Footer = () => {
 
     if (next > 0) {
       toast({
-        title: `SECRETS ${next}/3 UNLOCKED`,
         description: messages[next - 1],
       });
     }
@@ -60,7 +59,6 @@ const Footer = () => {
           className="font-pixel text-[10px] border border-gruvbox-bg3 px-3 py-1.5 text-gruvbox-fg4 hover:text-gruvbox-orange hover:border-gruvbox-orange transition-all flex items-center gap-1.5 cursor-pointer uppercase bg-gruvbox-bg2/40"
         >
           <Sparkles className="w-3 h-3 text-gruvbox-yellow" />
-          <span>SECRETS {secretsFound}/3</span>
         </button>
       </div>
     </footer>

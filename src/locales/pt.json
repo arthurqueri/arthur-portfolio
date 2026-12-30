@@ -21,7 +21,11 @@
     "cmd_cv": "$ download cv.pdf",
     "cmd_certs": "$ cat ./certificados",
     "cmd_mail": "$ mail --compose",
-    "scroll": "scroll"
+    "scroll": "scroll",
+    "proof1": "plataforma atual",
+    "proof2": "bugs com testes automatizados",
+    "proof3": "time internacional",
+    "proof4": "inglês avançado"
   },
   "about": {
     "header": "01. sobre",
