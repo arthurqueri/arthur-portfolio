@@ -13,39 +13,6 @@ const Projects = () => {
 
   const projects = [
     {
-      title: "SIGAMA Vision",
-      year: "2025",
-      type: t("projects.p1_type"),
-      description: t("projects.p1_desc"),
-      image: project1,
-      tags: ["React", "TypeScript", "Tailwind", "Recharts", "Claude API"],
-      demo: "https://sigama-vision.vercel.app/",
-      code: "https://github.com/arthurqueri/sigama-vision",
-      wip: false,
-    },
-    {
-      title: "DistroWiki",
-      year: "2025",
-      type: t("projects.p2_type"),
-      description: t("projects.p2_desc"),
-      image: project2,
-      tags: ["React", "TypeScript", "FastAPI", "Google Sheets API", "Groq API"],
-      demo: "https://distrowiki.site",
-      code: "https://github.com/arthurqueri/DistroWiki",
-      wip: false,
-    },
-    {
-      title: "Lumma.ia",
-      year: "2025",
-      type: t("projects.p3_type"),
-      description: t("projects.p3_desc"),
-      image: "https://topflightapps.com/wp-content/uploads/2020/09/chatbot-UI-concept.jpg",
-      tags: ["Spring", "Spring Boot", "Java", "Gradle", "Flutter", "Dart", "Docker", "PostgreSQL", "DBeaver"],
-      demo: null,
-      code: null,
-      wip: true,
-    },
-    {
       title: "Payment Ledger API",
       year: "2026",
       type: t("projects.p4_type"),
@@ -67,6 +34,28 @@ const Projects = () => {
       code: "https://github.com/arthurqueri/pix-checkout-app",
       wip: false,
     },
+    {
+      title: "SIGAMA Vision",
+      year: "2025",
+      type: t("projects.p1_type"),
+      description: t("projects.p1_desc"),
+      image: project1,
+      tags: ["React", "TypeScript", "Tailwind", "Recharts", "Claude API"],
+      demo: "https://sigama-vision.vercel.app/",
+      code: "https://github.com/arthurqueri/sigama-vision",
+      wip: false,
+    },
+    {
+      title: "DistroWiki",
+      year: "2025",
+      type: t("projects.p2_type"),
+      description: t("projects.p2_desc"),
+      image: project2,
+      tags: ["React", "TypeScript", "FastAPI", "Google Sheets API", "Groq API"],
+      demo: "https://distrowiki.site",
+      code: "https://github.com/arthurqueri/DistroWiki",
+      wip: false,
+    },
   ];
 
 
@@ -86,7 +75,6 @@ const Projects = () => {
       <div className="container mx-auto px-4 max-w-5xl mb-8 relative z-10">
         <div className="flex items-center gap-4 mb-4">
           <h2 className="font-pixel text-xl sm:text-2xl text-gruvbox-orange tracking-wider uppercase">
-            <span className="text-gruvbox-gray mr-3">02.</span>
             {t("nav.projects", "Projects")}
           </h2>
           <div className="flex-1 h-[1px] bg-gruvbox-bg3" />
@@ -111,9 +99,6 @@ const Projects = () => {
                   <div className="border border-gruvbox-bg3 bg-gruvbox-bg1 h-full flex flex-col group hover:border-gruvbox-orange/40 transition-all duration-300 shadow-lg">
                     {/* Title bar */}
                     <div className="tui-titlebar">
-                      <span className="tui-titlebar-dot bg-gruvbox-red" />
-                      <span className="tui-titlebar-dot bg-gruvbox-yellow" />
-                      <span className="tui-titlebar-dot bg-gruvbox-green" />
                       <span className="ml-2 text-[11px] font-mono">
                         {project.title.toLowerCase().replace(/\s+/g, "-")}
                       </span>
@@ -122,16 +107,6 @@ const Projects = () => {
                           [WIP]
                         </span>
                       )}
-                    </div>
-
-                    {/* Image */}
-                    <div className="relative overflow-hidden aspect-[4/3]">
-                      <img loading="lazy"
-                        src={project.image}
-                        alt={project.title}
-                        className="w-full h-full object-cover grayscale-[15%] group-hover:grayscale-0 transition-all duration-500"
-                      />
-                      <div className="absolute inset-0 bg-gradient-to-t from-gruvbox-bg1 via-transparent to-transparent opacity-80" />
                     </div>
 
                     {/* Content */}

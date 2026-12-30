@@ -10,7 +10,6 @@ const About = () => {
         {/* Section header in pixel font */}
         <div className="flex items-center gap-4 mb-10">
           <h2 className="font-pixel text-xl sm:text-2xl text-gruvbox-orange tracking-wider uppercase">
-            <span className="text-gruvbox-gray mr-3">01.</span>
             {t("nav.about", "About")}
           </h2>
           <div className="flex-1 h-[1px] bg-gruvbox-bg3" />
@@ -62,7 +61,7 @@ const About = () => {
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs font-mono">
                   <div className="flex justify-between border-b border-gruvbox-bg3/60 py-1">
                     <span className="text-gruvbox-fg">INSI</span>
-                    <span className="text-gruvbox-orange font-semibold">JAVA · INVESTMENTS (CURRENT)</span>
+                    <span className="text-gruvbox-orange font-semibold">JAVA · INVESTMENTS (ATUAL)</span>
                   </div>
                   <div className="flex justify-between border-b border-gruvbox-bg3/60 py-1">
                     <span className="text-gruvbox-fg">FLYRANK AI</span>
@@ -104,7 +103,7 @@ const About = () => {
         <div className="w-full mb-10 border border-gruvbox-bg3 bg-gruvbox-bg p-6 sm:p-8 text-sm leading-relaxed space-y-4 shadow-sm">
           <div className="flex items-center gap-2 border-b border-gruvbox-bg3 pb-3 text-xs text-gruvbox-fg4 font-mono">
             <span className="text-gruvbox-green">❯</span>
-            <span>cat ~/.config/bio.md</span>
+            <span>bio</span>
           </div>
 
           <p className="text-gruvbox-fg">
@@ -147,7 +146,7 @@ const About = () => {
             <div className="flex-1 h-[1px] bg-gruvbox-bg3/60" />
           </div>
 
-          <div className="relative pl-6 sm:pl-8 space-y-8">
+          <div className="relative pl-6 sm:pl-8 flex flex-col-reverse gap-8">
             {/* 1. MIDAS (Grupo MDS) - Mais antigo (topo) */}
             <div className="relative pb-2">
               {/* Vertical connector line down to next node */}
@@ -230,7 +229,7 @@ const About = () => {
                     · {t("about.exp_insi_role")}
                   </span>
                   <span className="font-mono text-[10px] text-gruvbox-green border border-gruvbox-green/40 px-1.5 py-0.2">
-                    ● CURRENT
+                    ● ATUAL
                   </span>
                 </div>
                 <div className="font-mono text-xs mt-1 mb-3 space-y-0.5">

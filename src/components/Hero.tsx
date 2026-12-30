@@ -37,14 +37,6 @@ const Hero = () => {
       id="hero"
       className="relative h-[100dvh] max-h-[100dvh] min-h-[560px] flex flex-col justify-between items-center bg-gruvbox-bg overflow-hidden pt-16 pb-3 px-4 select-none"
     >
-      {/* Interactive Dots Background with Mouse Spotlight & Bottom Fade Mask */}
-      <InteractiveDotGrid
-        dotSize={1.8}
-        gap={28}
-        glowRadius={150}
-        color="rgba(168, 153, 132, 0.16)"
-        activeColor="#fe8019"
-      />
 
       {/* Main Content Area - perfectly centered vertically */}
       <div className="container mx-auto max-w-4xl z-10 flex flex-col items-center text-center my-auto px-2">
@@ -53,7 +45,7 @@ const Hero = () => {
           <span className="w-2 h-2 rounded-full bg-gruvbox-green animate-pulse" />
           <span className="text-gruvbox-green font-bold">STATUS:</span>
           <span>
-            JAVA PLENO <span className="text-[#6a1b9a] font-bold">@ INSI · INVESTIMENTOS</span>
+            ABERTO A CONVERSAS SOBRE VAGAS REMOTAS
           </span>
         </div>
 
@@ -88,7 +80,7 @@ const Hero = () => {
             className="font-mono text-[11px] sm:text-xs px-3 sm:px-4 py-2 sm:py-2.5 bg-gruvbox-bg1/80 border border-gruvbox-bg3 text-gruvbox-blue hover:border-gruvbox-blue hover:text-gruvbox-fg transition-all flex items-center gap-1.5"
           >
             <Download className="w-3.5 h-3.5" />
-            <span>CV.PDF</span>
+            <span>CURRÍCULO</span>
           </a>
 
           <button
@@ -96,7 +88,7 @@ const Hero = () => {
             className="font-mono text-[11px] sm:text-xs px-3 sm:px-4 py-2 sm:py-2.5 bg-gruvbox-bg1/80 border border-gruvbox-bg3 text-gruvbox-yellow hover:border-gruvbox-yellow hover:text-gruvbox-fg transition-all flex items-center gap-1.5 cursor-pointer"
           >
             <Mail className="w-3.5 h-3.5" />
-            <span>CONTACT</span>
+            <span>CONTATO</span>
           </button>
         </div>
 

@@ -34,19 +34,6 @@ const Skills = () => {
       borderColor: "border-gruvbox-aqua/20",
       skills: ["Claude API", "Groq API"],
     },
-    {
-      category: t("skills.cat_soft"),
-      color: "text-gruvbox-orange",
-      borderColor: "border-gruvbox-orange/20",
-      skills: [
-        { key: "Comunicação", label: t("skills.comm") },
-        { key: "Trabalho em Equipe", label: t("skills.team") },
-        { key: "Resolução de Problemas", label: t("skills.prob") },
-        { key: "Criatividade", label: t("skills.creat") },
-        { key: "Scrum", label: "Scrum" },
-        { key: "Kanban", label: "Kanban" },
-      ],
-    },
   ];
 
   return (
@@ -55,7 +42,7 @@ const Skills = () => {
       <div className="container mx-auto px-4 max-w-5xl relative z-10">
         <div className="flex items-center gap-4 mb-4">
           <h2 className="font-pixel text-xl sm:text-2xl text-gruvbox-orange tracking-wider uppercase">
-            <span className="text-gruvbox-gray mr-3">03.</span>
+            
             {t("nav.skills", "Skills")}
           </h2>
           <div className="flex-1 h-[1px] bg-gruvbox-bg3" />
@@ -72,7 +59,6 @@ const Skills = () => {
               <div className="flex items-center gap-2 mb-3 pb-2 border-b border-gruvbox-bg3">
                 <span className={`${category.color} font-bold text-xs`}>▸</span>
                 <h3 className={`text-sm font-bold ${category.color}`}>{category.category}/</h3>
-                <span className="text-gruvbox-gray text-[10px] ml-auto">{category.skills.length} pkgs</span>
               </div>
               <div className="space-y-1">
                 {category.skills.map((skill, skillIndex) => {
@@ -81,7 +67,6 @@ const Skills = () => {
                   const Icon = techIcons[skillKey as keyof typeof techIcons];
                   return (
                     <div key={skillIndex} className="flex items-center gap-2 text-xs py-1 px-2 hover:bg-gruvbox-bg2 transition-colors group">
-                      <span className="text-gruvbox-green text-[10px]">✓</span>
                       {Icon && <span className="opacity-60 group-hover:opacity-100 transition-opacity"><Icon className="w-3.5 h-3.5" /></span>}
                       <span className="text-gruvbox-fg group-hover:text-gruvbox-fg">{skillLabel}</span>
                     </div>

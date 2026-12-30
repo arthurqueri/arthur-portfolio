@@ -22,12 +22,7 @@ const certData: CertCategory[] = [
     certs: [
       { name: "Java e a Arte da Abstração com Classes e Encapsulamento", file: "Certificado - Java e a Arte da Abstração com Classes e Encapsulamento.pdf" },
       { name: "Programação Orientada a Objetos Com Java", file: "Certificado - Programação Orientada a Objetos Com Java.pdf" },
-      { name: "Herança e Polimorfismo em Java", file: "Certificado - Herança e Polimorfismo em Java.pdf" },
-      { name: "Dominando Interfaces e Lambda em Java", file: "Certificado - Dominando Interfaces e Lambda em Java.pdf" },
       { name: "Imersão Prática com Collections e Outras Classes Úteis", file: "Certificado - Imersão Prática com Collections e Outras Classes Úteis do Java.pdf" },
-      { name: "Debugging e Tratamento de Exceções em Java", file: "Certificado - Debugging e o Tratamento de Exceções em Java.pdf" },
-      { name: "Persistência de Dados com Java", file: "Certificado - Persistência de Dados com Java.pdf" },
-      { name: "Boas Práticas de Desenvolvimento Java", file: "Certificado - Boas Práticas de Desenvolvimento de Aplicações Java.pdf" },
     ],
   },
   {
@@ -38,8 +33,6 @@ const certData: CertCategory[] = [
       { name: "Ecossistema Spring para Desenvolvimento de APIs", file: "Certificado - Ecossistema Spring para Desenvolvimento de APIs.pdf" },
       { name: "API REST Documentada com Spring Web e Swagger", file: "Certificado - Criando uma API REST Documentada com Spring Web e Swagger.pdf" },
       { name: "Segurança a uma API REST com Spring Security", file: "Certificado - Adicionando Segurança a uma API REST com Spring Security.pdf" },
-      { name: "API Inteligente com Reconhecimento de Fala e Spring Boot", file: "Certificado - Desenvolvendo sua API Inteligente com Reconhecimento de Fala e Spring Boot.pdf" },
-      { name: "Globant — Java & Spring Boot AI Developer", file: "Certificado - Globant - Java & Spring Boot AI Developer.pdf" },
     ],
   },
   {
@@ -48,7 +41,6 @@ const certData: CertCategory[] = [
     icon: FlaskConical,
     certs: [
       { name: "Testes Unitários Com JUnit", file: "Certificado - Testes Unitários Com JUnit.pdf" },
-      { name: "Testes Unitários em Java com JUnit", file: "Certificado - Testes Unitários em Java com JUnit.pdf" },
     ],
   }
 
@@ -83,7 +75,6 @@ const Certificates = () => {
       <div className="container mx-auto px-4 max-w-5xl relative z-10">
         <div className="flex items-center gap-4 mb-4">
           <h2 className="font-pixel text-xl sm:text-2xl text-gruvbox-orange tracking-wider uppercase">
-            <span className="text-gruvbox-gray mr-3">04.</span>
             {t("nav.certificates", "Certificates")}
           </h2>
           <div className="flex-1 h-[1px] bg-gruvbox-bg3" />

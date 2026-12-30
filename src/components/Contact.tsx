@@ -202,7 +202,6 @@ const Contact = () => {
         {/* Section Header */}
         <div className="flex items-center gap-4 mb-10">
           <h2 className="font-pixel text-xl sm:text-2xl text-gruvbox-orange tracking-wider uppercase">
-            <span className="text-gruvbox-gray mr-3">05.</span>
             {t("nav.contact", "Contact")}
           </h2>
           <div className="flex-1 h-[1px] bg-gruvbox-bg3" />
@@ -238,7 +237,7 @@ const Contact = () => {
             <div className="border border-gruvbox-bg3/40 bg-gruvbox-bg1/20 p-4 mt-6 text-xs font-mono text-gruvbox-fg4 space-y-2">
               <div className="flex items-center gap-2 text-gruvbox-green font-bold text-[11px]">
                 <span className="w-2 h-2 rounded-full bg-gruvbox-green animate-pulse" />
-                <span>{isPt ? "DISPONIBILIDADE IMEDIATA" : "OPEN FOR OPPORTUNITIES"}</span>
+                <span>{isPt ? "ABERTO A CONVERSAS" : "OPEN FOR OPPORTUNITIES"}</span>
               </div>
               <p className="text-[11px] leading-relaxed">
                 {isPt
@@ -248,112 +247,6 @@ const Contact = () => {
             </div>
           </div>
 
-          {/* Right Column: Interactive Guest Terminal (Samuel Rizzon style) */}
-          <div className="border border-gruvbox-bg3 bg-gruvbox-bg1/90 shadow-2xl relative">
-            {/* Terminal Window Chrome */}
-            <div className="bg-gruvbox-bg2 px-4 py-2 border-b border-gruvbox-bg3 flex items-center justify-between">
-              <div className="flex items-center gap-1.5">
-                <span className="w-2.5 h-2.5 rounded-full bg-gruvbox-red" />
-                <span className="w-2.5 h-2.5 rounded-full bg-gruvbox-yellow" />
-                <span className="w-2.5 h-2.5 rounded-full bg-gruvbox-green" />
-                <span className="ml-2 text-gruvbox-fg4 font-pixel text-[10px]">
-                  guest@arthurhenrique.dev
-                </span>
-              </div>
-              <TerminalIcon className="w-3.5 h-3.5 text-gruvbox-gray" />
-            </div>
-
-            {/* Terminal Screen */}
-            <div
-              ref={screenRef}
-              className="p-4 h-64 overflow-y-auto font-mono text-xs space-y-2 scrollbar-thin bg-black/40"
-            >
-              {logs.map((log, idx) => (
-                <div
-                  key={idx}
-                  className={`leading-relaxed ${
-                    log.type === "user"
-                      ? "text-gruvbox-orange"
-                      : log.type === "success"
-                      ? "text-gruvbox-green"
-                      : log.type === "error"
-                      ? "text-gruvbox-red"
-                      : "text-gruvbox-fg4"
-                  }`}
-                >
-                  {log.text}
-                </div>
-              ))}
-            </div>
-
-            {/* Prompt Line */}
-            <form
-              onSubmit={(e) => {
-                e.preventDefault();
-                handleCommand(cmdInput);
-              }}
-              className="border-t border-gruvbox-bg3/80 bg-gruvbox-bg px-4 py-2.5 flex items-center gap-2 text-xs font-mono"
-            >
-              <span className="text-gruvbox-green font-bold">guest ~ $</span>
-              <input
-                type="text"
-                value={cmdInput}
-                onChange={(e) => setCmdInput(e.target.value)}
-                placeholder={
-                  isPt
-                    ? "digite um comando (ex: help, note, brick)"
-                    : "type a command (e.g. help, note, brick)"
-                }
-                className="flex-1 bg-transparent border-none outline-none text-gruvbox-fg placeholder:text-gruvbox-bg4 font-mono text-xs"
-              />
-            </form>
-
-            {/* Terminal Chips / Buttons */}
-            <div className="border-t border-gruvbox-bg3 bg-gruvbox-bg2/60 p-2.5 flex flex-wrap gap-2 text-[11px] font-pixel">
-              <button
-                type="button"
-                onClick={() => {
-                  setShowNoteForm((prev) => !prev);
-                  setLogs((prev) => [
-                    ...prev,
-                    {
-                      text: showNoteForm
-                        ? isPt
-                          ? "formulário de nota fechado."
-                          : "closed note form."
-                        : isPt
-                        ? "formulário de nota aberto abaixo."
-                        : "opened note form below.",
-                      type: "system",
-                    },
-                  ]);
-                }}
-                className="px-3 py-1.5 bg-gruvbox-fg text-gruvbox-bg hover:bg-white uppercase font-bold transition-all cursor-pointer"
-              >
-                {showNoteForm
-                  ? isPt
-                    ? "FECHAR NOTA"
-                    : "CLOSE NOTE"
-                  : isPt
-                  ? "ESCREVER NOTA"
-                  : "WRITE A NOTE"}
-              </button>
-              <button
-                type="button"
-                onClick={() => handleCommand("github")}
-                className="px-3 py-1.5 border border-gruvbox-bg3 text-gruvbox-fg hover:border-gruvbox-green uppercase transition-all cursor-pointer"
-              >
-                {isPt ? "SEGUIR" : "FOLLOW"}
-              </button>
-              <button
-                type="button"
-                onClick={() => handleCommand("help")}
-                className="px-3 py-1.5 border border-gruvbox-bg3 text-gruvbox-yellow hover:border-gruvbox-yellow uppercase transition-all cursor-pointer"
-              >
-                {isPt ? "AJUDA" : "HELP"}
-              </button>
-            </div>
-          </div>
         </div>
 
         {/* Expandable Message / Note Form */}

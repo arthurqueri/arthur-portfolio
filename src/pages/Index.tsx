@@ -7,7 +7,6 @@ const Skills = lazy(() => import("@/components/Skills"));
 const Certificates = lazy(() => import("@/components/Certificates"));
 const Contact = lazy(() => import("@/components/Contact"));
 const Footer = lazy(() => import("@/components/Footer"));
-const ScrollRunnerBar = lazy(() => import("@/components/ScrollRunnerBar"));
 
 const Index = () => {
   return (
@@ -21,7 +20,6 @@ const Index = () => {
         <Certificates />
         <Contact />
         <Footer />
-        <ScrollRunnerBar />
       </Suspense>
     </div>
   );
