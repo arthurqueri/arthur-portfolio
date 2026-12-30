@@ -39,11 +39,11 @@ const Navigation = () => {
   };
 
   const navLinks = [
-    { name: "PROJETOS", id: "projects" },
-    { name: "SOBRE", id: "about" },
+    { name: t("nav.projects").toUpperCase(), id: "projects" },
+    { name: t("nav.about").toUpperCase(), id: "about" },
     { name: "SKILLS", id: "skills" },
     { name: "CERTS", id: "certificates" },
-    { name: "CONTATO", id: "contact" },
+    { name: t("nav.contact").toUpperCase(), id: "contact" },
   ];
 
   const currentLang = i18n.language && i18n.language.startsWith("pt") ? "PT" : "EN";

@@ -134,5 +134,27 @@
     "made_with": "Feito com",
     "by": "por",
     "rights": "Todos os direitos reservados."
+  },
+  "ui": {
+    "status": "ABERTO A CONVERSAS SOBRE VAGAS REMOTAS",
+    "ficha": "Ficha",
+    "inicio": "Início",
+    "atuacao": "Atuação",
+    "atuacao_val": "Insi / Porto · investimentos",
+    "base": "Base",
+    "base_val": "São Luís, MA · remoto",
+    "ingles": "Inglês",
+    "trajetoria": "Trajetória",
+    "posicoes": "Principais posições",
+    "cv": "CURRÍCULO",
+    "contato": "CONTATO",
+    "remoto": "REMOTO · BRASIL",
+    "dev_atual": "DESENVOLVEDOR I (ATUAL)",
+    "sao_luis": "Construo sistema financeiro a partir do Maranhão, pra times em qualquer lugar. São Luís é minha base; o trabalho é remoto.",
+    "sim": "simulação · saldo:",
+    "btn2x": "enviar a mesma transferência 2x",
+    "btn50": "disparar 50 ao mesmo tempo",
+    "replay": "ignorado (idempotência)",
+    "ok": "saldo ok"
   }
 }

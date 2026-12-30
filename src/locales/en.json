@@ -134,5 +134,27 @@
     "made_with": "Made with",
     "by": "by",
     "rights": "All rights reserved."
+  },
+  "ui": {
+    "status": "OPEN TO TALKS ABOUT REMOTE ROLES",
+    "ficha": "Fact sheet",
+    "inicio": "Since",
+    "atuacao": "Current role",
+    "atuacao_val": "Insi / Porto · investments",
+    "base": "Based in",
+    "base_val": "São Luís, Brazil · remote",
+    "ingles": "English",
+    "trajetoria": "Track record",
+    "posicoes": "Main positions",
+    "cv": "RÉSUMÉ",
+    "contato": "CONTACT",
+    "remoto": "REMOTE · BRAZIL",
+    "dev_atual": "DEVELOPER I (CURRENT)",
+    "sao_luis": "I build financial systems from Maranhão, for teams anywhere. São Luís is my base; the work is remote.",
+    "sim": "simulation · balance:",
+    "btn2x": "send the same transfer twice",
+    "btn50": "fire 50 at once",
+    "replay": "ignored (idempotency)",
+    "ok": "balance ok"
   }
 }

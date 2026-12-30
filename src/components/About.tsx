@@ -7,7 +7,7 @@ const About = () => {
     <section id="about" className="pt-20 pb-32 bg-gruvbox-bg1 relative overflow-hidden">
       <div className="section-ambient-glow" />
       <div aria-hidden className="azulejo-divider" />
-      <p className="container mx-auto px-4 max-w-5xl relative z-10 font-mono text-xs text-gruvbox-fg4 mb-8">Construo sistema financeiro a partir do Maranhão, pra times em qualquer lugar. São Luís é minha base; o trabalho é remoto.</p>
+      <p className="container mx-auto px-4 max-w-5xl relative z-10 font-mono text-xs text-gruvbox-fg4 mb-8">{t("ui.sao_luis")}</p>
       <div className="container mx-auto px-4 max-w-5xl relative z-10">
         {/* Section header in pixel font */}
         <div className="flex items-center gap-4 mb-10">
@@ -34,7 +34,7 @@ const About = () => {
               {/* Header row */}
               <div className="flex items-center justify-between border-b border-gruvbox-bg3 pb-3">
                 <span className="font-pixel text-xs text-gruvbox-fg4 tracking-widest uppercase">
-                  REMOTO · BRASIL
+                  {t("ui.remoto")}
                 </span>
                 <div className="flex items-center gap-2 font-pixel text-xs text-gruvbox-fg">
                   <span>🇧🇷 🇺🇸</span>
@@ -55,12 +55,12 @@ const About = () => {
               {/* Inventory stats */}
               <div className="pt-2">
                 <p className="font-pixel text-[11px] text-gruvbox-fg4 tracking-wider uppercase mb-2">
-                  Trajetória
+                  {t("ui.trajetoria")}
                 </p>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs font-mono">
                   <div className="flex justify-between border-b border-gruvbox-bg3/60 py-1">
                     <span className="text-gruvbox-fg">INSI</span>
-                    <span className="text-gruvbox-orange font-semibold">DESENVOLVEDOR I (ATUAL)</span>
+                    <span className="text-gruvbox-orange font-semibold">{t("ui.dev_atual")}</span>
                   </div>
                   <div className="flex justify-between border-b border-gruvbox-bg3/60 py-1">
                     <span className="text-gruvbox-fg">FLYRANK AI</span>
