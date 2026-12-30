@@ -50,14 +50,14 @@ const About = () => {
                   Arthur Henrique
                 </h3>
                 <p className="font-mono text-xs text-gruvbox-orange uppercase tracking-wider mt-1">
-                  Class: Java Developer · Investments
+                  Desenvolvedor Java · Plataformas de Investimentos
                 </p>
               </div>
 
               {/* Inventory stats */}
               <div className="pt-2">
                 <p className="font-pixel text-[11px] text-gruvbox-fg4 tracking-wider uppercase mb-2">
-                  Inventory
+                  Trajetória
                 </p>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs font-mono">
                   <div className="flex justify-between border-b border-gruvbox-bg3/60 py-1">
@@ -87,10 +87,10 @@ const About = () => {
                 </div>
               </div>
 
-              {/* Special Move */}
+              {/* Foco */}
               <div className="pt-2">
                 <p className="font-pixel text-[11px] text-gruvbox-fg4 tracking-wider uppercase mb-1">
-                  Special Move
+                  Foco
                 </p>
                 <p className="font-mono text-xs text-gruvbox-yellow italic">
                   &quot;Resolver desafios complexos com engenharia sólida, interfaces fluidas e IA aplicada.&quot;

@@ -58,7 +58,7 @@ const Hero = () => {
         </div>
 
         {/* Big Pixel Headline */}
-        <h1 className="font-pixel text-3xl sm:text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight text-gruvbox-fg mb-2 sm:mb-3 md:mb-4 select-none drop-shadow-[0_4px_16px_rgba(0,0,0,0.8)]">
+        <h1 className="font-pixel text-3xl sm:text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight text-gruvbox-fg mb-2 sm:mb-3 md:mb-4 select-none uppercase drop-shadow-[0_4px_16px_rgba(0,0,0,0.8)]">
           Arthur <span className="text-gruvbox-orange">Henrique</span>
         </h1>
 
@@ -113,6 +113,14 @@ const Hero = () => {
               {social.name}
             </a>
           ))}
+        </div>
+
+        {/* Proof strip */}
+        <div className="mt-4 flex flex-wrap items-center justify-center gap-x-5 gap-y-1 text-[10px] sm:text-xs font-mono text-gruvbox-fg4">
+          <span><strong className="text-gruvbox-orange">Porto · investimentos</strong> {t("hero.proof1")}</span>
+          <span><strong className="text-gruvbox-orange">-30%</strong> {t("hero.proof2")}</span>
+          <span><strong className="text-gruvbox-orange">Chicago · remoto</strong> {t("hero.proof3")}</span>
+          <span><strong className="text-gruvbox-orange">C1</strong> {t("hero.proof4")}</span>
         </div>
       </div>
 
