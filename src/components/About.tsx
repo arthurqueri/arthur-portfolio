@@ -27,9 +27,6 @@ const About = () => {
                 alt="Arthur Henrique"
                 className="w-full h-full object-cover grayscale-[15%] hover:grayscale-0 transition-all duration-300"
               />
-              <span className="absolute -bottom-2.5 left-1/2 -translate-x-1/2 font-pixel text-[9px] bg-gruvbox-orange text-gruvbox-bg px-2 py-0.5 tracking-wider uppercase font-bold">
-                JAVA PLENO
-              </span>
             </div>
 
             {/* Profile Info */}
@@ -63,7 +60,7 @@ const About = () => {
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs font-mono">
                   <div className="flex justify-between border-b border-gruvbox-bg3/60 py-1">
                     <span className="text-gruvbox-fg">INSI</span>
-                    <span className="text-gruvbox-orange font-semibold">JAVA · INVESTMENTS (ATUAL)</span>
+                    <span className="text-gruvbox-orange font-semibold">DESENVOLVEDOR I (ATUAL)</span>
                   </div>
                   <div className="flex justify-between border-b border-gruvbox-bg3/60 py-1">
                     <span className="text-gruvbox-fg">FLYRANK AI</span>
