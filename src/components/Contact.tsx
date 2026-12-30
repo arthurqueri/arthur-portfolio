@@ -107,7 +107,7 @@ const Contact = () => {
         },
       ]);
     } else if (trimmed === "github") {
-      window.open("https://github.com/arthurhenriquelopes", "_blank");
+      window.open("https://github.com/arthurqueri", "_blank");
       setLogs((prev) => [
         ...prev,
         {
@@ -190,7 +190,7 @@ const Contact = () => {
   };
 
   const socials = [
-    { name: "GITHUB", handle: "@arthurhenriquelopes", url: "https://github.com/arthurhenriquelopes" },
+    { name: "GITHUB", handle: "@arthurqueri", url: "https://github.com/arthurqueri" },
     { name: "LINKEDIN", handle: "@arthur-henrique-lopes", url: "https://www.linkedin.com/in/arthur-henrique-lopes/" },
     { name: "EMAIL", handle: "arthurhenriquelopesf@gmail.com", url: "mailto:arthurhenriquelopesf@gmail.com" },
   ];
@@ -242,8 +242,8 @@ const Contact = () => {
               </div>
               <p className="text-[11px] leading-relaxed">
                 {isPt
-                  ? "Atualmente aberto para novas oportunidades, projetos de engenharia full-stack e desafios com IA aplicada."
-                  : "Currently open to new opportunities, full-stack engineering roles, and applied AI challenges."}
+                  ? "Aberto a oportunidades como desenvolvedor Java pleno, remoto."
+                  : "Open to mid-level Java developer roles, remote."}
               </p>
             </div>
           </div>

@@ -91,7 +91,7 @@ const Navigation = () => {
             <div className="flex items-center gap-4">
               {/* GitHub Link */}
               <a
-                href="https://github.com/arthurhenriquelopes"
+                href="https://github.com/arthurqueri"
                 target="_blank"
                 rel="noreferrer"
                 className="font-pixel text-[11px] tracking-wider text-gruvbox-fg4 hover:text-gruvbox-green flex items-center gap-1 transition-colors"
@@ -123,7 +123,7 @@ const Navigation = () => {
             <button
               onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
               className="text-gruvbox-fg4 hover:text-gruvbox-orange transition-colors p-1"
-              aria-label="Abrir menu"
+              aria-label="Menu"
             >
               {isMobileMenuOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
             </button>
@@ -148,7 +148,7 @@ const Navigation = () => {
             ))}
             <div className="pt-2 border-t border-gruvbox-bg3 flex items-center justify-between">
               <a
-                href="https://github.com/arthurhenriquelopes"
+                href="https://github.com/arthurqueri"
                 target="_blank"
                 rel="noreferrer"
                 className="font-pixel text-xs text-gruvbox-fg4 hover:text-gruvbox-green flex items-center gap-1"

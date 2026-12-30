@@ -50,7 +50,7 @@ const About = () => {
                   Arthur Henrique
                 </h3>
                 <p className="font-mono text-xs text-gruvbox-orange uppercase tracking-wider mt-1">
-                  Class: Full-Stack Builder & Architect
+                  Class: Java Developer · Investments
                 </p>
               </div>
 
@@ -62,11 +62,11 @@ const About = () => {
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs font-mono">
                   <div className="flex justify-between border-b border-gruvbox-bg3/60 py-1">
                     <span className="text-gruvbox-fg">INSI</span>
-                    <span className="text-gruvbox-orange font-semibold">FULL-STACK (ATUAL)</span>
+                    <span className="text-gruvbox-orange font-semibold">JAVA · INVESTMENTS (CURRENT)</span>
                   </div>
                   <div className="flex justify-between border-b border-gruvbox-bg3/60 py-1">
                     <span className="text-gruvbox-fg">FLYRANK AI</span>
-                    <span className="text-gruvbox-purple">AI BACKEND (ESTÁGIO)</span>
+                    <span className="text-gruvbox-purple">BACKEND AI ENGINEER</span>
                   </div>
                   <div className="flex justify-between border-b border-gruvbox-bg3/60 py-1">
                     <span className="text-gruvbox-fg">MIDAS SISTEMAS</span>
@@ -230,7 +230,7 @@ const About = () => {
                     · {t("about.exp_insi_role")}
                   </span>
                   <span className="font-mono text-[10px] text-gruvbox-green border border-gruvbox-green/40 px-1.5 py-0.2">
-                    ● ATUAL
+                    ● CURRENT
                   </span>
                 </div>
                 <div className="font-mono text-xs mt-1 mb-3 space-y-0.5">

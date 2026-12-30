@@ -8,13 +8,13 @@ const Skills = () => {
       category: t("skills.cat_front"),
       color: "text-gruvbox-blue",
       borderColor: "border-gruvbox-blue/20",
-      skills: ["React", "Vue", "TypeScript", "JavaScript", "Tailwind", "HTML", "CSS"],
+      skills: ["React", "Angular", "TypeScript", "JavaScript", "Tailwind", "HTML", "CSS"],
     },
     {
       category: t("skills.cat_back"),
       color: "text-gruvbox-green",
       borderColor: "border-gruvbox-green/20",
-      skills: ["Spring Boot", "Java", "FastAPI", "Python", "PostgreSQL", "REST API"],
+      skills: ["Java 17/21", "Spring Boot", "Kafka", "REST API", "PostgreSQL", "MySQL", "DocumentDB", "Node/TypeScript", "Python/FastAPI", "JUnit/Mockito"],
     },
     {
       category: t("skills.cat_mobile"),
@@ -26,7 +26,7 @@ const Skills = () => {
       category: t("skills.cat_tools"),
       color: "text-gruvbox-yellow",
       borderColor: "border-gruvbox-yellow/20",
-      skills: ["Git", "Docker", "DBeaver", "Gradle", "Vite", "Pinia", "Recharts"],
+      skills: ["Git/GitHub", "Docker", "AWS Lambda", "Gradle", "Maven", "Swagger", "Linux/Bash"],
     },
     {
       category: t("skills.cat_ai"),

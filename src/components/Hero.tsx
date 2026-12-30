@@ -27,7 +27,7 @@ const Hero = () => {
   };
 
   const socials = [
-    { name: "GITHUB", url: "https://github.com/arthurhenriquelopes" },
+    { name: "GITHUB", url: "https://github.com/arthurqueri" },
     { name: "LINKEDIN", url: "https://www.linkedin.com/in/arthur-henrique-lopes/" },
     { name: "EMAIL", url: "mailto:arthurhenriquelopesf@gmail.com" },
   ];
@@ -53,7 +53,7 @@ const Hero = () => {
           <span className="w-2 h-2 rounded-full bg-gruvbox-green animate-pulse" />
           <span className="text-gruvbox-green font-bold">STATUS:</span>
           <span>
-            FULL-STACK DEV <span className="text-[#6a1b9a] font-bold">@ INSI</span>
+            JAVA PLENO <span className="text-[#6a1b9a] font-bold">@ INSI · INVESTIMENTOS</span>
           </span>
         </div>
 
@@ -64,19 +64,7 @@ const Hero = () => {
 
         {/* Tagline / Subtitle */}
         <div className="font-mono text-[11px] sm:text-xs md:text-sm text-gruvbox-fg4 max-w-xl mb-3 sm:mb-4 md:mb-6 space-y-1 leading-relaxed uppercase tracking-wider">
-          <p>
-            {t("hero.tagline_line1", "FULL-STACK ENGINEER. FOUNDER OF")}{" "}
-            <a
-              href="https://distrowiki.site"
-              target="_blank"
-              rel="noreferrer"
-              className="text-gruvbox-aqua font-bold hover:underline underline-offset-4 decoration-gruvbox-aqua/60 transition-all inline-flex items-center gap-1"
-            >
-              DISTROWIKI
-              <ExternalLink className="w-3 h-3 inline" />
-            </a>
-            .
-          </p>
+          <p>{t("hero.tagline_line1")}</p>
           <p className="text-gruvbox-gray">
             {t(
               "hero.tagline_line2",
