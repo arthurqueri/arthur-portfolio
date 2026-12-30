@@ -1,5 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;600;700;800&display=swap");
-@import url("https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap");
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
@@ -48,7 +47,7 @@
     --input: 20 5% 22%;
     --ring: 27 99% 55%;
 
-    --radius: 0px;
+    --radius: 16px;
 
     --sidebar-background: 0 0% 10%;
     --sidebar-foreground: 43 46% 82%;
@@ -66,21 +65,21 @@
     --chart-5: 338 47% 55%;
 
     /* Gruvbox accent colors */
-    --gruvbox-red: #fb4934;
-    --gruvbox-green: #b8bb26;
-    --gruvbox-yellow: #fabd2f;
-    --gruvbox-blue: #83a598;
-    --gruvbox-purple: #d3869b;
-    --gruvbox-aqua: #8ec07c;
-    --gruvbox-orange: #fe8019;
-    --gruvbox-gray: #928374;
-    --gruvbox-fg: #ebdbb2;
-    --gruvbox-fg4: #a89984;
-    --gruvbox-bg: #1d2021;
-    --gruvbox-bg1: #282828;
-    --gruvbox-bg2: #3c3836;
-    --gruvbox-bg3: #504945;
-    --gruvbox-bg4: #665c54;
+    --gruvbox-red: #F97066;
+    --gruvbox-green: #34D399;
+    --gruvbox-yellow: #E7C873;
+    --gruvbox-blue: #7DD3FC;
+    --gruvbox-purple: #C4B5FD;
+    --gruvbox-aqua: #5EEAD4;
+    --gruvbox-orange: #D4A94E;
+    --gruvbox-gray: #7C8AA5;
+    --gruvbox-fg: #F2EFE6;
+    --gruvbox-fg4: #9AA7BD;
+    --gruvbox-bg: #0B1220;
+    --gruvbox-bg1: #111A2E;
+    --gruvbox-bg2: #16223A;
+    --gruvbox-bg3: #24314E;
+    --gruvbox-bg4: #33456B;
 
     --font-sans: 'JetBrains Mono', 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace;
     --font-serif: 'JetBrains Mono', monospace;
@@ -143,8 +142,8 @@
 
   body {
     @apply bg-background text-foreground;
-    font-family: var(--font-mono);
-    font-size: 14px;
+    font-family: 'Inter', system-ui, sans-serif;
+    font-size: 15px;
     line-height: 1.6;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
@@ -482,3 +481,12 @@
     background: radial-gradient(ellipse 70% 45% at 50% 0%, rgba(219, 120, 88, 0.04), transparent 70%);
   }
 }
+
+/* Midnight Ledger — nova estética */
+body{background:radial-gradient(900px 500px at 85% -10%,rgba(212,169,78,.14),transparent 60%),radial-gradient(800px 500px at -10% 20%,rgba(94,234,212,.08),transparent 60%),#0B1220}
+.font-pixel{font-family:'Fraunces',serif!important;letter-spacing:-.01em}
+.tui-window{border-radius:20px;box-shadow:0 24px 60px rgba(0,0,0,.35)}
+.tui-titlebar{border-radius:20px 20px 0 0}
+.tui-tag{border-radius:999px!important;padding:2px 10px!important}
+button,a{border-radius:12px}
+h1,h2,h3{letter-spacing:-.02em}

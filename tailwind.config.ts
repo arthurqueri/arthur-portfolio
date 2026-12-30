@@ -59,21 +59,21 @@ export default {
   			},
   			// Gruvbox semantic colors
   			gruvbox: {
-  				red: '#fb4934',
-  				green: '#b8bb26',
-  				yellow: '#fabd2f',
-  				blue: '#83a598',
-  				purple: '#d3869b',
-  				aqua: '#8ec07c',
-  				orange: '#fe8019',
-  				gray: '#928374',
-  				fg: '#ebdbb2',
-  				fg4: '#a89984',
-  				bg: '#1d2021',
-  				bg1: '#282828',
-  				bg2: '#3c3836',
-  				bg3: '#504945',
-  				bg4: '#665c54',
+  				red: '#F97066',
+  				green: '#34D399',
+  				yellow: '#E7C873',
+  				blue: '#7DD3FC',
+  				purple: '#C4B5FD',
+  				aqua: '#5EEAD4',
+  				orange: '#D4A94E',
+  				gray: '#7C8AA5',
+  				fg: '#F2EFE6',
+  				fg4: '#9AA7BD',
+  				bg: '#0B1220',
+  				bg1: '#111A2E',
+  				bg2: '#16223A',
+  				bg3: '#24314E',
+  				bg4: '#33456B',
   			}
   		},
   		borderRadius: {
@@ -114,7 +114,7 @@ export default {
   		},
   		fontFamily: {
   			pixel: [
-  				'"Silkscreen"',
+  				'"Fraunces"',
   				'monospace'
   			],
   			mono: [
