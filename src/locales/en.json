@@ -83,7 +83,9 @@
     "p4_type": "Open Source",
     "p4_desc": "Two clicks must not become two payments: append-only entries, pessimistic locking and idempotency, proven by 12 integration tests. Java 21, Spring Boot, PostgreSQL/Flyway.",
     "p5_type": "Open Source",
-    "p5_desc": "A repeated webhook must not confirm twice: simulated PIX checkout with BR Code/EMV payload, QR code and idempotent confirmation. Angular + Spring Boot."
+    "p5_desc": "A repeated webhook must not confirm twice: simulated PIX checkout with BR Code/EMV payload, QR code and idempotent confirmation. Angular + Spring Boot.",
+    "p6_type": "Language design",
+    "p6_desc": "A new programming language on paper: Smalltalk syntax, Kotlin-style null safety and JavaScript as the target. Examples, no compiler yet."
   },
   "skills": {
     "subtitle": "Technologies and tools I master to create efficient solutions",

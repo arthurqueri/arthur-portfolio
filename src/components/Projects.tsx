@@ -7,10 +7,13 @@ import { useState } from "react";
 import { techIcons } from "@/lib/icons";
 import { useTranslation } from "react-i18next";
 import LedgerDemo from "./LedgerDemo";
+import ProjectDialog from "./ProjectDialog";
 
 const Projects = () => {
   const { t } = useTranslation();
   const [expandedProjects, setExpandedProjects] = useState<Set<number>>(new Set());
+
+  const [selected, setSelected] = useState<number | null>(null);
 
   const projects = [
     {
@@ -57,6 +60,17 @@ const Projects = () => {
       code: "https://github.com/arthurqueri/DistroWiki",
       wip: false,
     },
+    {
+      title: "Missive",
+      year: "2026",
+      type: t("projects.p6_type"),
+      description: t("projects.p6_desc"),
+      image: project3,
+      tags: ["Language design", "JavaScript"],
+      demo: "/missive/",
+      code: "https://github.com/arthurqueri/missive",
+      wip: true,
+    },
   ];
 
 
@@ -96,7 +110,13 @@ const Projects = () => {
               const visibleTags = isExpanded ? project.tags : project.tags.slice(0, 4);
 
               return (
-                <div key={index}>
+                <div
+                  key={index}
+                  className="cursor-pointer"
+                  onClick={(e) => {
+                    if (!(e.target as HTMLElement).closest("button, a, input")) setSelected(index);
+                  }}
+                >
                   <div className="border border-gruvbox-bg3 bg-gruvbox-bg1 h-full flex flex-col group hover:border-gruvbox-orange/40 transition-all duration-300 shadow-lg">
                     {/* Title bar */}
                     <div className="tui-titlebar">
@@ -115,7 +135,9 @@ const Projects = () => {
                       <div>
                         <div className="flex items-center justify-between gap-2 mb-2">
                           <h3 className="font-pixel text-xs sm:text-sm text-gruvbox-fg group-hover:text-gruvbox-orange transition-colors">
-                            {project.title}
+                            <button type="button" className="text-left" onClick={() => setSelected(index)}>
+                              {project.title}
+                            </button>
                           </h3>
                           <span className="text-[10px] font-mono text-gruvbox-fg4 border border-gruvbox-bg3 px-1.5 py-0.5 whitespace-nowrap">
                             {project.year} · {project.type}
@@ -184,6 +206,7 @@ const Projects = () => {
             })}
           </div>
       </div>
+      <ProjectDialog project={selected === null ? null : projects[selected]} onClose={() => setSelected(null)} />
     </section>
   );
 };
